@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone Fitness Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        function validate(event) {
+            event.preventDefault(); // Prevent form submission
+
+            let name = document.myForm.name.value.trim();
+            let age = document.myForm.age.value.trim();
+            let email = document.myForm.email.value.trim();
+            let phone = document.myForm.pno.value.trim();
+            let gender = document.querySelector('input[name="gender"]:checked');
+            let province = document.myForm.Province.value;
+            let message = document.myForm.msg.value.trim();
+
+            if (name === "") {
+                alert("Please enter your name.");
+                return false;
+            }
+            if (age === "" || isNaN(age) || age < 16) {
+                alert("Please enter a valid age (16+ required).");
+                return false;
+            }
+            if (!email.includes("@") || email.lastIndexOf(".") - email.indexOf("@") < 2) {
+                alert("Please enter a valid email address.");
+                return false;
+            }
+            if (isNaN(phone) || phone.length !== 10) {
+                alert("Please enter a valid 10-digit phone number.");
+                return false;
+            }
+            if (!gender) {
+                alert("Please select your gender.");
+                return false;
+            }
+            if (province === "0") {
+                alert("Please select your province.");
+                return false;
+            }
+            if (message.length < 10) {
+                alert("Please enter a message (minimum 10 characters).");
+                return false;
+            }
+
+            alert("Form submitted successfully!");
+            document.myForm.submit();
+        }
+    </script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+    <div class="bg-white shadow-lg rounded-lg p-6 w-full max-w-lg">
+        <h1 class="text-3xl font-bold text-center mb-4">Join Online Classes</h1>
+        <p class="text-center mb-4 text-gray-700">Get fit and stay healthy with our state-of-the-art equipment, expert trainers, and a friendly environment!</p>
+
+        <form name="myForm" method="post" onsubmit="validate(event)">
+            <label class="block mb-2 font-semibold">Full Name</label>
+            <input type="text" name="name" placeholder="Enter your full name" class="w-full p-2 border rounded-md mb-4">
+            
+            <label class="block mb-2 font-semibold">Age</label>
+            <input type="text" name="age" placeholder="Enter your age" class="w-full p-2 border rounded-md mb-4">
+            
+            <label class="block mb-2 font-semibold">Email</label>
+            <input type="email" name="email" placeholder="Enter your email" class="w-full p-2 border rounded-md mb-4">
+            
+            <label class="block mb-2 font-semibold">Phone Number</label>
+            <input type="text" name="pno" placeholder="Enter your 10-digit phone number" class="w-full p-2 border rounded-md mb-4">
+            
+            <label class="block mb-2 font-semibold">Gender</label>
+            <div class="flex gap-4 mb-4">
+                <label><input type="radio" name="gender" value="Male"> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+            </div>
+            
+            <label class="block mb-2 font-semibold">Province</label>
+            <select name="Province" class="w-full p-2 border rounded-md mb-4">
+                <option value="0">Choose a Province</option>
+                <option value="1">Northern</option>
+                <option value="2">North Western</option>
+                <option value="3">Western</option>
+                <option value="4">North Central</option>
+                <option value="5">Central</option>
+                <option value="6">Sabaragamuwa</option>
+                <option value="7">Eastern</option>
+                <option value="8">Uva</option>
+                <option value="9">Southern</option>
+            </select>
+            
+            <label class="block mb-2 font-semibold">Message</label>
+            <textarea name="msg" rows="4" placeholder="Why do you want to join our gym?" class="w-full p-2 border rounded-md mb-4"></textarea>
+            
+            <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded-md w-full hover:bg-blue-600">Submit</button>
+        </form>
+        
+        <div class="mt-4 text-center">
+            <a href="Fitzone1.php" class="bg-gray-300 text-black px-4 py-2 rounded-md hover:bg-gray-400">Home Page</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<?php
+include '../configuration/config.php';
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $member_id = $_POST['member_id'];
+    $fullname = $_POST['fullname'];
+    $age = $_POST['age'];
+    $address = $_POST['address'];
+    $email = $_POST['email'];
+    $phone = $_POST['phone'];
+    $dob = $_POST['dob'];
+    $membership = $_POST['membership'];
+
+    // Update query without password
+    $sql = "UPDATE members SET 
+                fullname='$fullname', 
+                age='$age', 
+                address='$address', 
+                email='$email', 
+                phone='$phone', 
+                dob='$dob', 
+                membership='$membership'
+            WHERE id=$member_id";
+
+    if (mysqli_query($conn, $sql)) {
+        echo "<script>alert('Member updated successfully!'); window.location.href='manage_members.php';</script>";
+    } else {
+        echo "<script>alert('Error updating member: " . mysqli_error($conn) . "'); window.history.back();</script>";
+    }
+}
+?>

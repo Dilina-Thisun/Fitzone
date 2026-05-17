@@ -1,0 +1,103 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone Fitness Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+   <!-- Navigation Bar -->
+   <nav class="bg-blue-900 text-white p-4 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center">
+        <h2 class="text-2xl font-bold">FitZone Fitness Center</h2>
+        <ul class="md:flex space-x-6">
+            <li><a href="index.html" class="hover:text-yellow-400">Home</a></li>
+            <li><a href="membership.html" class="hover:text-yellow-400">Membership Plans</a></li>
+            <li><a href="fitzone about.html" class="hover:text-yellow-400">About Us</a></li>
+            <li><a href="blogs.html" class="hover:text-yellow-400">Blogs</a></li>
+            <li><a href="schedule.html" class="hover:text-yellow-400">Class Schedule</a></li>
+            <li><a href="contact.html" class="hover:text-yellow-400">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+    <!-- Hero Section -->
+    <section class="bg-cover bg-center h-80 flex items-center justify-center text-white text-center" style="background-image: url('https://source.unsplash.com/1600x900/?gym,fitness');">
+        <div class="bg-black bg-opacity-50 p-6 rounded-lg">
+            <h1 class="text-4xl font-bold">Choose Your Membership Plan</h1>
+            <p class="mt-2 text-lg">Get fit, stay strong, and transform your lifestyle with FitZone!</p>
+        </div>
+    </section>
+
+    <!-- Membership Plans Section -->
+    <section class="container mx-auto my-12 p-6">
+        <h2 class="text-3xl font-bold text-center text-blue-900 mb-6">Membership Plans</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+
+            <!-- Basic Plan -->
+            <div class="bg-white p-6 rounded-lg shadow-lg text-center hover:scale-105 transition transform duration-300">
+                <img src="https://img.icons8.com/ios/100/body.png" class="mx-auto mb-4" />
+                <h3 class="text-2xl font-bold">Basic Plan</h3>
+                <p class="text-gray-600 mt-2">Access to gym facilities</p>
+                <p class="text-lg mt-2">✔ Gym Access</p>
+                <p class="text-lg">✔ Locker Facilities</p>
+                <p class="text-xl font-bold mt-4 text-blue-900">LKR 5,000 / Month</p>
+                <a href="signin.html">
+                    <button class="bg-yellow-400 text-black font-bold px-6 py-2 mt-4 rounded-lg">
+                        Join Now
+                    </button>
+                </a>
+            </div>
+
+            <!-- Standard Plan -->
+            <div class="bg-white p-6 rounded-lg shadow-lg text-center hover:scale-105 transition transform duration-300">
+                <img src="https://img.icons8.com/ios/100/dumbbell.png" class="mx-auto mb-4" />
+                <h3 class="text-2xl font-bold">Standard Plan</h3>
+                <p class="text-gray-600 mt-2">Gym + Group Fitness Classes</p>
+                <p class="text-lg mt-2">✔ Gym Access</p>
+                <p class="text-lg">✔ Fitness Classes</p>
+                <p class="text-lg">✔ Free Diet Consultation</p>
+                <p class="text-xl font-bold mt-4 text-blue-900">LKR 8,500 / Month</p>
+                <a href="signin.html">
+                    <button class="bg-yellow-400 text-black font-bold px-6 py-2 mt-4 rounded-lg">
+                        Join Now
+                    </button>
+                </a>
+            </div>
+
+            <!-- Premium Plan -->
+            <div class="bg-white p-6 rounded-lg shadow-lg text-center hover:scale-105 transition transform duration-300">
+                <img src="https://img.icons8.com/ios/100/body.png" class="mx-auto mb-4" />
+                <h3 class="text-2xl font-bold">Premium Plan</h3>
+                <p class="text-gray-600 mt-2">Gym + Classes + Personal Training</p>
+                <p class="text-lg mt-2">✔ Gym Access</p>
+                <p class="text-lg">✔ Personal Training</p>
+                <p class="text-lg">✔ Free Supplements</p>
+                <p class="text-lg">✔ Nutrition & Diet Plan</p>
+                <p class="text-xl font-bold mt-4 text-blue-900">LKR 12,000 / Month</p>
+                <a href="signin.html">
+                    <button class="bg-yellow-400 text-black font-bold px-6 py-2 mt-4 rounded-lg">
+                        Join Now
+                    </button>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 text-white text-center py-6">
+        <p class="text-sm">&copy; 2025 FitZone Fitness Center. All rights reserved.</p>
+    </footer>
+
+    <!-- Hide loader after page load -->
+    <script>
+        window.addEventListener("load", function () {
+            const loader = document.getElementById("loader");
+            loader.style.display = "none";
+        });
+    </script>
+
+</body>
+</html>

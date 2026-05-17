@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FitZone Fitness Center</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: linear-gradient(135deg, #1f1c2c, #928dab);
+    }
+    @keyframes fade-in {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fade-in 1.2s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center px-4 py-10 font-sans text-white">
+
+  <div class="max-w-xl w-full bg-[#1e1e2f] p-10 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.7)] border border-gray-700 animate-fade-in">
+    <h2 class="text-4xl font-extrabold mb-3 text-center text-yellow-400 tracking-wide">🔥 Create Your Account</h2>
+    <p class="text-center text-gray-300 mb-6">Start your fitness journey today! 💥</p>
+
+    <form action="signup.php" method="POST" class="space-y-5">
+
+      <input type="text" name="name" placeholder="👤 Full Name" required
+        class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400 text-white placeholder-gray-400" />
+
+      <input type="email" name="email" placeholder="📧 Email Address" required
+        class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400 text-white placeholder-gray-400" />
+
+      <input type="text" name="phone" placeholder="📱 Phone Number" required
+        class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400 text-white placeholder-gray-400" />
+
+      <!-- Age Field -->
+      <input type="number" name="age" placeholder="🎂 Age" min="10" max="100" required
+        class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400 text-white placeholder-gray-400" />
+
+      <!-- Gender Field -->
+      <select name="gender" required
+        class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400 text-white">
+        <option value="">🚻 Select Gender</option>
+        <option value="Male">♂️ Male</option>
+        <option value="Female">♀️ Female</option>
+        <option value="Other">⚧️ Other</option>
+      </select>
+
+      <input type="password" name="password" placeholder="🔒 Create Password" required
+        class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400 text-white placeholder-gray-400" />
+
+      <input type="password" name="confirm_password" placeholder="🔐 Confirm Password" required
+        class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400 text-white placeholder-gray-400" />
+
+      <button type="submit"
+        class="w-full bg-yellow-400 text-black font-bold py-3 rounded-full hover:bg-yellow-300 transition duration-300 text-lg">
+        🚀 Create Account
+      </button>
+    </form>
+
+    <p class="text-center text-sm text-gray-400 mt-6">Already have an account? 
+      <a href="signin.html" class="text-yellow-400 hover:underline">Login Here</a>
+    </p>
+
+    <!-- Go Back to Home Button -->
+    <div class="mt-6 text-center">
+      <a href="signin.html" 
+         class="bg-gray-800 text-white font-semibold py-2 px-6 rounded-full hover:bg-gray-700 transition duration-300 inline-block">
+        ⬅️ Go Back
+      </a>
+    </div>
+  </div>
+</body>
+</html>

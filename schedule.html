@@ -1,0 +1,157 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone Fitness Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+   <!-- Navigation Bar -->
+   <nav class="bg-blue-900 text-white p-4 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h2 class="text-2xl font-bold">FitZone Fitness Center</h2>
+            <ul class="md:flex space-x-6">
+                <li><a href="Fitzone1.php" class="hover:text-yellow-400">Home</a></li>
+                <li><a href="membership.html" class="hover:text-yellow-400">Membership Plans</a></li>
+                <li><a href="fitzone about.php" class="hover:text-yellow-400">About Us</a></li>
+                <li><a href="blogs.html" class="hover:text-yellow-400">Blogs</a></li>
+                <li><a href="schedule.php" class="hover:text-yellow-400">Class Schedule</a></li>
+                <li><a href="contact.html" class="hover:text-yellow-400">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-cover bg-center h-64 flex items-center justify-center text-white text-center" style="background-image: url('https://source.unsplash.com/1600x900/?gym,fitness');">
+        <div class="bg-black bg-opacity-50 p-6 rounded-lg">
+            <h1 class="text-4xl font-bold">Class Schedule</h1>
+            <p class="mt-2 text-lg">Find the perfect class to match your schedule!</p>
+        </div>
+    </section>
+
+    <!-- Instructor Section -->
+    <section class="container mx-auto my-12 p-6">
+        <h2 class="text-3xl font-bold text-center text-blue-900 mb-6">Meet Our Instructors</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+            <div class="bg-white p-4 shadow-lg rounded-lg">
+                <h3 class="text-xl font-bold">Amila Perera</h3>
+                <p>Yoga & Pilates Expert</p>
+            </div>
+            <div class="bg-white p-4 shadow-lg rounded-lg">
+                <h3 class="text-xl font-bold">Kasun Silva</h3>
+                <p>Strength & Weight Training Coach</p>
+            </div>
+            <div class="bg-white p-4 shadow-lg rounded-lg">
+                <h3 class="text-xl font-bold">Dilshan Fernando</h3>
+                <p>HIIT & Functional Training Specialist</p>
+            </div>
+            <div class="bg-white p-4 shadow-lg rounded-lg">
+                <h3 class="text-xl font-bold">Lakshmi De Silva</h3>
+                <p>Zumba & Dance Fitness Instructor</p>
+            </div>
+            <div class="bg-white p-4 shadow-lg rounded-lg">
+                <h3 class="text-xl font-bold">Ruwan Jayawardena</h3>
+                <p>Boxing & Martial Arts Trainer</p>
+            </div>
+            <div class="bg-white p-4 shadow-lg rounded-lg">
+                <h3 class="text-xl font-bold">Thilini Weerasinghe</h3>
+                <p>Spin & Cardio Specialist</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Class Schedule Table -->
+    <section class="container mx-auto my-12 p-6">
+        <h2 class="text-3xl font-bold text-center text-blue-900 mb-6">Weekly Class Schedule</h2>
+
+        <div class="overflow-x-auto">
+            <table class="w-full border-collapse border border-gray-300 shadow-lg bg-white rounded-lg">
+                <thead>
+                    <tr class="bg-blue-900 text-white">
+                        <th class="p-4">Day</th>
+                        <th class="p-4">Time</th>
+                        <th class="p-4">Class</th>
+                        <th class="p-4">Instructor</th>
+                        <th class="p-4">Location</th>
+                    </tr>
+                </thead>
+                <tbody class="text-center">
+                    <!-- Monday to Sunday with more schedules -->
+                    <tr class="hover:bg-gray-100 transition">
+                        <td class="p-4 font-bold">Monday</td>
+                        <td class="p-4">6:00 AM - 7:00 AM</td>
+                        <td class="p-4">Yoga & Pilates</td>
+                        <td class="p-4">Amila Perera</td>
+                        <td class="p-4">Studio A</td>
+                    </tr>
+                    <tr class="hover:bg-gray-100 transition">
+                        <td class="p-4 font-bold">Tuesday</td>
+                        <td class="p-4">7:00 AM - 8:00 AM</td>
+                        <td class="p-4">Strength Training</td>
+                        <td class="p-4">Kasun Silva</td>
+                        <td class="p-4">Weight Room</td>
+                    </tr>
+                    <tr class="hover:bg-gray-100 transition">
+                        <td class="p-4 font-bold">Wednesday</td>
+                        <td class="p-4">6:30 AM - 7:30 AM</td>
+                        <td class="p-4">Spin Class</td>
+                        <td class="p-4">Thilini Weerasinghe</td>
+                        <td class="p-4">Cycle Studio</td>
+                    </tr>
+                    <tr class="hover:bg-gray-100 transition">
+                        <td class="p-4 font-bold">Thursday</td>
+                        <td class="p-4">6:00 AM - 7:00 AM</td>
+                        <td class="p-4">Boxing</td>
+                        <td class="p-4">Ruwan Jayawardena</td>
+                        <td class="p-4">Main Hall</td>
+                    </tr>
+                    <tr class="hover:bg-gray-100 transition">
+                        <td class="p-4 font-bold">Friday</td>
+                        <td class="p-4">7:00 AM - 8:00 AM</td>
+                        <td class="p-4">Zumba</td>
+                        <td class="p-4">Lakshmi De Silva</td>
+                        <td class="p-4">Studio B</td>
+                    </tr>
+                    <tr class="hover:bg-gray-100 transition">
+                        <td class="p-4 font-bold">Saturday</td>
+                        <td class="p-4">8:00 AM - 9:00 AM</td>
+                        <td class="p-4">HIIT</td>
+                        <td class="p-4">Dilshan Fernando</td>
+                        <td class="p-4">Main Hall</td>
+                    </tr>
+                    <tr class="hover:bg-gray-100 transition">
+                        <td class="p-4 font-bold">Sunday</td>
+                        <td class="p-4">9:00 AM - 10:00 AM</td>
+                        <td class="p-4">Yoga & Pilates</td>
+                        <td class="p-4">Amila Perera</td>
+                        <td class="p-4"><b>(Zoom Class)</b>
+
+                  
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="signin.html">
+                    <button class="bg-yellow-400 text-black font-bold px-6 py-2 mt-4 rounded-lg">
+                        Join Now
+                    </button>
+                </a>
+        </div>
+    </section>
+    
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 text-white text-center py-6">
+        <p class="text-sm">&copy; 2025 FitZone Fitness Center. All rights reserved.</p>
+    </footer>
+
+    <!-- Hide loader after page load -->
+    <script>
+        window.addEventListener("load", function () {
+            const loader = document.getElementById("loader");
+            loader.style.display = "none";
+        });
+    </script>
+
+</body>
+</html>
